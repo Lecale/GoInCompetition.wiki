@@ -1,0 +1,15 @@
+All future work should be along the lines of the following in the next version
+
+Version 2
+* Complete the list of Alterations
+* Switch convention to Fig A.B.C: 
+* Make a standard convention for table borders in ODT
+* Proofread everything to make sure it makes sense
+* Switch all CAPSLOCK japanese words into CAPSLOCK in a different font japanese words
+
+Version 3
+* Obtain a paper copy of the book itself 
+* Proofread everything to make sure it makes sense
+
+Not in scope is making everything super nicely in Latex so that it becomes a book standard
+
