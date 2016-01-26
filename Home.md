@@ -17,7 +17,7 @@ Software used
 Version 1 was completed on January 23rd 2016. The chapters are done in slightly different styles, and the print quality is pretty basic. There may be some issues with the pdf compatibility due to using LibreOffice to generate them. For all corrections please use http://senseis.xmp.net/?IanDavis%2FGoInCompetitionErrata 
 
 Game Index
-* 1 White: Alexandru Batnariu, 4-kyu  Black: Serban Cantacuzino, 2-kyu   
+* 1 White: Alexandru Butnariu, 4-kyu  Black: Serban Cantacuzino, 2-kyu   
 * 2 White:Lucretiu Calota , 1-dan  Black: Walter Schmidt , 3-dan   
 * 3 White: Radu Baciu, 4-dan  Black: Walter Schmidt, 3-dan 
 * 4 White: Hai Tao Zhang, 4-dan  Black: Lucretiu Calota, 1-dan  
