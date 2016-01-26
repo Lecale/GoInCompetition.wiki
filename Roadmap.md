@@ -1,6 +1,6 @@
 All future work should be along the lines of the following in the next version
 
-Version 2
+Version 2 (Let us say this will start in June 2016)
 * Complete the list of Alterations
 * Switch convention to Fig A.B.C: 
 * Switch KEIMA to KEIMA in a different font
