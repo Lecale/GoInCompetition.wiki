@@ -24,3 +24,5 @@ Game Index
 * 5 White: Radu Baciu, 4-dan Black: Hai Tao Zhang, 4-dan
 * 6 White: Haruia Sumiya, 4-dan Black: Radu Baciu, 4-dan 
 * 7 White: Alexandru Butnariu 1-kyu  Black: Lucretiu Calota 2-dan 
+
+[Roadmap](https://github.com/Lecale/GoInCompetition/wiki/Roadmap)
